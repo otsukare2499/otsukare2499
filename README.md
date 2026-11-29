@@ -4,6 +4,7 @@
 - 応用情報技術者試験: 2024年(令和6年)7月4日 合格
 
 - AWS Certitied Cloud Practitioner: 2023年(令和6年)3月16日 取得
+- AWS Solutions Architect Associate: 2026年(令和8年)10月10日 取得
 
 - HCD基礎検定: 2026年(令和8年)7月29日 合格
 
